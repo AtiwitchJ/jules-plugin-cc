@@ -1,0 +1,20 @@
+{
+  "name": "agents-plugin-cc-jules",
+  "interface": {
+    "displayName": "Jules Plugin"
+  },
+  "plugins": [
+    {
+      "name": "jules",
+      "source": {
+        "source": "local",
+        "path": "./plugins/jules"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

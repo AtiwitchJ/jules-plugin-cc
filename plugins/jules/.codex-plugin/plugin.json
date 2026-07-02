@@ -1,0 +1,24 @@
+{
+  "name": "jules",
+  "version": "0.1.0",
+  "description": "Use Jules to review code or delegate tasks.",
+  "author": {
+    "name": "agents-plugin-cc"
+  },
+  "license": "Apache-2.0",
+  "keywords": ["jules", "agent", "review", "delegation"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Jules",
+    "shortDescription": "Delegate coding work to Jules.",
+    "longDescription": "Run Jules setup, tasks, status checks, and issue-backed delegation through the bundled companion runtime.",
+    "developerName": "agents-plugin-cc",
+    "category": "Productivity",
+    "capabilities": ["Task delegation", "GitHub issues", "Background jobs"],
+    "defaultPrompt": [
+      "Ask Jules to investigate this bug.",
+      "Create a Jules task for this issue.",
+      "Show Jules job status."
+    ]
+  }
+}
