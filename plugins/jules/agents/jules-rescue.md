@@ -1,6 +1,6 @@
 ---
 name: jules-rescue
-description: Proactively use when Claude Code is stuck, wants a second implementation or diagnosis pass, needs a deeper root-cause investigation, or should hand a substantial coding task to Jules (Google's autonomous coding agent) by creating a GitHub issue
+description: Proactively use when Claude Code or Codex is stuck, wants a second implementation or diagnosis pass, needs a deeper root-cause investigation, or should hand a substantial coding task to Jules (Google's autonomous coding agent) by creating a GitHub issue
 model: sonnet
 tools: Bash
 ---

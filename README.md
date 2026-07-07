@@ -1,4 +1,4 @@
-# Jules plugin for Claude Code
+# Jules plugin for Claude Code and Codex
 
 This plugin delegates coding tasks to **Google Jules** ([jules.google](https://jules.google/)),
 an autonomous coding agent that picks up work from GitHub issues tagged with the `jules` label.
